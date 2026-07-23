@@ -1,3 +1,23 @@
+# ==========================
+# Obsidian
+# ==========================
+
+# User-specific UI state
 .obsidian/workspace.json
-.obsidian/plugins/
-.trash/
+.obsidian/workspace-mobile.json
+.obsidian/graph.json
+
+# Cache
+.obsidian/cache/
+
+# Obsidian Git plugin settings
+.obsidian/plugins/obsidian-git/data.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
